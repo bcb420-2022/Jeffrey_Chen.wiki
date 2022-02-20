@@ -8,6 +8,7 @@ Welcome to the Jeffrey_Chen wiki!
 
 [1. Account setup](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/1.-Account-setup)  
 [2. Docker setup](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/2.-Docker-setup)
+[3. A1 Journal](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/3.-A1-Journal)
 
 ## Copyright
 
