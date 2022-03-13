@@ -10,7 +10,8 @@ Welcome to the Jeffrey_Chen wiki!
 [2. Docker setup](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/2.-Docker-setup)  
 [3. A1 Journal](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/3.-A1-Journal)  
 [4. Journal Entry - Annotation Sources](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/4.-Annotation-sources)   
-[5. Journal Entry - G:Profiler](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/5.-G-profiler)   
+[5. Journal Entry - G:Profiler](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/5.-G-profiler)  
+[6. A2 Journal](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/6.-A2-Journal)     
 
 
 
