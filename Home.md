@@ -13,6 +13,7 @@ Welcome to the Jeffrey_Chen wiki!
 [5. Journal Entry - G:Profiler](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/5.-G-profiler)  
 [6. A2 Journal](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/6.-A2-Journal)     
 [7. Journal Entry - GSEA](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/7.-GSEA)  
+[8. A3 Journal](https://github.com/bcb420-2022/Jeffrey_Chen/wiki/7.-A3-Journal)   
 
 
 
